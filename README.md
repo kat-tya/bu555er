@@ -25,7 +25,7 @@ https://github.com/user-attachments/assets/961188f6-4357-41f2-85f3-6417744181fb
 
 ## Шаг третий
 Воссоздать и протестировать схему на хлебной доске.
-<img width="426" height="320" alt="Скриншот 03-12-2026 220000" src="https://github.com/user-attachments/assets/050d172d-44ea-43c8-b5a9-da7953830c89" />
+<img width="511" height="384" alt="Скриншот 03-12-2026 220000" src="https://github.com/user-attachments/assets/050d172d-44ea-43c8-b5a9-da7953830c89" />
 
 
 
