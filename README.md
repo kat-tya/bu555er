@@ -16,7 +16,7 @@
 
 ## Шаг второй
 Припаять провода к пьезоизлучателю, проверить его работоспособность с помощью генератора сигналов.
-<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/9513bf74-2d1e-4cc6-8a75-e7402c99f7dd" />
+<img width="320" height="426" alt="image" src="https://github.com/user-attachments/assets/9513bf74-2d1e-4cc6-8a75-e7402c99f7dd" />
 
 
 https://github.com/user-attachments/assets/961188f6-4357-41f2-85f3-6417744181fb
