@@ -125,8 +125,8 @@ https://github.com/user-attachments/assets/fd01c830-fc15-4b35-a742-74398dbe3836
 
 Если не получается, придётся всё бросить.
 
-## Сиять
-
+## Шаг четырнадцатый
+Сиять
 
 
 https://github.com/user-attachments/assets/9e05e5c5-a7ce-4a65-87e6-8fa56ebf1199
